@@ -1,8 +1,8 @@
 {
-  "skill_name": "sumu",
+  "skill_name": "lean-code",
   "trigger": {
     "positive": [
-      "Use sumu to implement this export feature",
+      "Use lean-code to implement this export feature",
       "This code is way too convoluted, rewrite it simpler without changing behavior",
       "Don't over-engineer it, just add sorting by name to the list",
       "What in this commit can we delete?",

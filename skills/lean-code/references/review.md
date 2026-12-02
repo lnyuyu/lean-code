@@ -1,4 +1,4 @@
-# Sumu review
+# lean-code review
 
 Complexity only: find structure that doesn't pay for itself and propose a simpler replacement, with evidence. Read-only by default.
 The judgment comes from the tests in [SKILL.md](../SKILL.md); this file covers scope, verification and the report.
